@@ -1,0 +1,1 @@
+print("some code") #this is the command that prints the words some code
